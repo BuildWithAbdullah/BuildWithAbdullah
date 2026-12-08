@@ -12,6 +12,7 @@ solutions that survive the next deployment and the next developer.
 
 [workwithabdullah.dev](https://workwithabdullah.dev) &middot;
 [Webwright Labs](https://webwrightlabs.com) &middot;
+[Webwright Labs on GitHub](https://github.com/webwrightlabs) &middot;
 [Hire me on Upwork](https://www.upwork.com/freelancers/abdullahshabbir) &middot;
 [hello@workwithabdullah.dev](mailto:hello@workwithabdullah.dev)
 
@@ -117,8 +118,8 @@ looks like an oversight.
 
 ## Webwright Labs
 
-I run [Webwright Labs](https://webwrightlabs.com), a small web studio, and I
-lead the engineering there. I work with a small team, and I work white label for
+I run [Webwright Labs](https://webwrightlabs.com), a web engineering studio, and I
+lead the engineering there. I work with the studio team, and we work white label for
 agencies, which means the work ships under your name and your client never hears
 mine.
 
@@ -136,6 +137,7 @@ left, which is why they can be published at all.
 | Studio and agency work | [hello@webwrightlabs.com](mailto:hello@webwrightlabs.com) |
 | Personal site | [workwithabdullah.dev](https://workwithabdullah.dev) |
 | Studio | [webwrightlabs.com](https://webwrightlabs.com) |
+| Studio on GitHub | [@webwrightlabs](https://github.com/webwrightlabs) |
 | Upwork | [Abdullah Shabbir on Upwork](https://www.upwork.com/freelancers/abdullahshabbir) |
 | LinkedIn | [abdullah-shabbir-web-engineer](https://www.linkedin.com/in/abdullah-shabbir-web-engineer/) |
 
