@@ -4,7 +4,8 @@
 accessibility, security, development and AI.**
 
 Slow website? Failed ADA audit? Hacked website? Poor Core Web Vitals? Need AI
-features or automation? Those are the problems I work on, and have since 2023.
+features or automation? Those are the problems I work on, and have since 2023,
+across 100+ websites.
 
 Platform-agnostic. I fix root causes rather than symptoms, and I write
 solutions that survive the next deployment and the next developer.
