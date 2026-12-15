@@ -1,52 +1,71 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Abdullah Shabbir, web engineer and founder of Webwright Labs. Accessibility, speed, security, migrations and builds for 100+ websites." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://workwithabdullah.dev"><img src="https://img.shields.io/badge/workwithabdullah.dev-0b0e11?style=for-the-badge" alt="Personal site: workwithabdullah.dev"></a>
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/Webwright%20Labs-c6f24e?style=for-the-badge&labelColor=0b0e11" alt="Studio: Webwright Labs"></a>
+  <a href="https://www.linkedin.com/in/abdullah-shabbir-web-engineer/"><img src="https://img.shields.io/badge/LinkedIn-0b0e11?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://dev.to/buildwithabdullah"><img src="https://img.shields.io/badge/dev.to-0b0e11?style=for-the-badge" alt="Articles on dev.to"></a>
+</p>
+
 # Abdullah Shabbir
 
-**Web engineer. I handle the technical side of websites: speed, SEO,
-accessibility, security, development and AI.**
+**I handle the technical side of websites.** Slow pages, failed accessibility audits,
+hacked sites, risky migrations and builds that need to be right the first time.
+I have done this since 2023, across 100+ websites, and I run
+[Webwright Labs](https://webwrightlabs.com) ([@webwrightlabs](https://github.com/webwrightlabs)).
 
-Slow website? Failed ADA audit? Hacked website? Poor Core Web Vitals? Need AI
-features or automation? Those are the problems I work on, and have since 2023,
-across 100+ websites.
+Everything below is open source, tested by machine, and honest about what a machine cannot check.
 
-Platform-agnostic. I fix root causes rather than symptoms, and I write
-solutions that survive the next deployment and the next developer.
+## What I fix
 
-[workwithabdullah.dev](https://workwithabdullah.dev) &middot;
-[Webwright Labs](https://webwrightlabs.com) &middot;
-[Webwright Labs on GitHub](https://github.com/webwrightlabs) &middot;
-[hello@workwithabdullah.dev](mailto:hello@workwithabdullah.dev)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+**Accessibility**<br>
+ADA and WCAG 2.2 Level AA audits, remediation and verification, including PDFs and forms. Keyboard and screen reader testing by hand, not scanner output alone.
 
-## What I do
+</td>
+<td width="50%" valign="top">
 
-**Accessibility** ADA, WCAG 2.0, 2.1 and 2.2 Level AA. Audits, remediation and
-verification across themes, page builders and closed platforms, including PDF
-and form remediation. Manual screen reader and keyboard testing, not scanner
-output alone.
+**Speed and Core Web Vitals**<br>
+LCP, INP and CLS diagnosed by phase, so the fix lands on the part of the metric that is actually slow.
 
-**Performance and Core Web Vitals** LCP, INP, CLS, FCP and TTFB. Diagnosis by
-phase attribution, so the fix addresses the part of the metric that is actually
-slow.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Security and emergency recovery** Hardening, malware cleanup, blocklist
-delisting, white screen of death recovery, and post-incident work that closes
-the entry point rather than just removing the payload.
+**Security and recovery**<br>
+Hardening, malware cleanup, blocklist delisting and incident follow up that closes the way in, not just the symptom.
 
-**Technical SEO** Crawlability, indexation, structured data, Search Console
-diagnostics, redirects and migrations.
+</td>
+<td width="50%" valign="top">
 
-**Consent and analytics** Cookie banners that work with a keyboard, consent
-defaults declared before the tags load rather than after, and tag containers
-where every tag states which consent it needs instead of nobody having looked.
+**Migrations, SEO and builds**<br>
+Zero downtime moves, DNS and mail that survive them, technical SEO, and builds on WordPress, Shopify, Wix, Squarespace, Webflow and React.
 
-**AI integration and automation** OpenAI API integrations, chatbots, and
-workflow automation built into real production systems.
+</td>
+</tr>
+</table>
 
-Plus e-commerce build and maintenance: WooCommerce, Shopify and Liquid.
+## Featured work
 
----
+| | What it does | Try it |
+|---|---|---|
+| [**WCAG Fix Library**](https://github.com/BuildWithAbdullah/wcag-fix-library) | Failing and corrected markup by WCAG criterion, with a real browser audit of the failures scanners never report | `npm run axe` |
+| [**site-audit**](https://github.com/BuildWithAbdullah/site-audit-cli) | Accessibility, Core Web Vitals, SEO and security headers in one command, plus what no scanner can check | `npx github:BuildWithAbdullah/site-audit-cli <url>` |
+| [**WordPress Security Hardening**](https://github.com/BuildWithAbdullah/wordpress-security-hardening) | Must-use plugins and a live security header check, every verdict tested | `bash scripts/check-headers.sh <url>` |
+| [**Core Web Vitals Checklist**](https://github.com/BuildWithAbdullah/core-web-vitals-checklist) | The order to diagnose and fix LCP, INP and CLS | `node tools/audit-page.mjs <file>` |
+| [**Shopify Accessibility Patterns**](https://github.com/BuildWithAbdullah/shopify-accessibility-patterns) | Theme level fixes for Online Store 2.0, never overlays | `npm run demo` |
+| [**Accessible React Components**](https://github.com/BuildWithAbdullah/accessible-react-components) | ARIA patterns with keyboard behaviour tested | `npm run demo` |
 
-## Tools
+<details>
+<summary><b>All tools and pattern libraries</b></summary>
+
+### Tools
 
 | Repository | What it is |
 |---|---|
@@ -55,7 +74,7 @@ Plus e-commerce build and maintenance: WooCommerce, Shopify and Liquid.
 | [site-migration-and-dns](https://github.com/BuildWithAbdullah/site-migration-and-dns) | `migrate-check` verifies a website migration before and after the switch: DNS zone shape, the TTL arithmetic that sets how long a rollback takes, SPF, DKIM and DMARC so mail survives a zone rebuilt at a new host, certificate coverage and HSTS, redirect map coverage, mixed content, and the staging robots.txt and canonical that get shipped live. Plus a serialization aware search and replace for the byte length prefixes a plain text replace silently breaks. A catalogue of 78 findings across eight areas, one entry per reason a check can fire rather than one per check, each with its fix and a sentence about what it does not establish. Thirteen failing and corrected pairs reach 48 of them, and 78 fixtures reach all 78, each declaring the exact set of findings and the severity of each, compared in both directions so a fixture that trips something it did not declare fails as loudly as one that misses something. Writing them produced eight defects that had already shipped, and three of the eight came out of that structure rather than out of reading the code. Two were the same mistake in different records: where two SPF records are published only the first was judged, so the set of findings moved with the order the resolver happened to return them in, and DNS promises no order for TXT records at all. A DKIM record with no p= tag raised nothing, because it is not empty so the revoked key branch did not fire, and there is no key to measure so the short key branch did not either, which means the most broken form the record can take passed every check. HSTS with no max-age, and max-age=0, both read as healthy, and worse, includeSubDomains on a header every browser discards could still drive a verdict about subdomain coverage. A DMARC record reading p=reject with pct=0 was reported at low severity as a percentage below 100, when it applies the policy to no mail at all and therefore enforces exactly as much as p=none while printing as the strictest setting available. A redirect loop was reported once per member, because walking the map from every entry point reaches the same cycle once per node. And a reference to http://localhost was reported as mixed content with a next action nobody can follow, since the fix is to delete the reference rather than to obtain a certificate for a loopback address. Ten declared limits are asserted from both sides: the blind side proves the limit is real, and the covered side proves it is narrow, because a blind side on its own is satisfied by a check somebody deleted. The collector was the other half of the work. Its argument parsing had never been tested, and the usage line documented a space separated selector list the parser did not accept, so following the documentation collected no DKIM records at all and wrote the zone file into a new directory named after the flag. Every decision now lives in modules driven by stubs, the entry point is 26 lines and three branches, and the suite runs the binary through a symlink because that is how npm installs it. The package also claimed a floor of Node 18 with no ceiling while its own verifier failed on Node 24, which prints a different summary line from 20 and 22, so the floor is an exact version asserted in CI and the test count comes from a custom reporter. Only the collector touches the network, and CI asserts that too. 319 tests, 67 repository assertions, no dependencies, Node 20.0.0 exactly, 22 and 24. |
 | [site-monitoring](https://github.com/BuildWithAbdullah/site-monitoring) | A broken monitor and a healthy site look identical from the outside, because both are quiet, and almost everything that goes wrong in this domain is a version of that: a health endpoint answering 200 while the database is down, an alert that treats an absence of samples as good news, a check whose timeout is longer than its interval so the samples that matter are never taken, a schedule that cannot deliver the interval the alerts were written against. `site-monitoring` reads the five kinds of thing that decide whether an outage is ever noticed: the endpoint a monitor polls, the JSON that declares checks and alerts, the client instrumentation, the synthetic journeys, and the workflow that runs the lot alongside the baseline the next run is compared against. Two of those five are configuration rather than code, because a check running every fifteen minutes against a five minute alert window is invisible in any amount of source. A catalogue of 64 findings across 7 areas, one entry per reason rather than one per check, each declaring the complete set of severities it can be emitted at and asserted in both directions, with the second direction run over an invented finding id so a passing comparison is not a loop that never ran. 39 pattern pairs, a failing file beside a corrected one, and no fixtures at all, because every catalogued finding is reached by a pair rather than by a bare demonstration; all 114 artefacts declare the exact set of findings they produce and the suite compares that set both ways. 18 declared limits, thirteen that hide a problem and five that manufacture a finding you have to know to discard, each with a blind file and a contrast file and both halves of its meaning asserted. 411 tests and 71 repository assertions, each proved individually non-vacuous by a suite that copies the tree, makes one named change and requires the matching claim to fail. That suite earned its place on the first run: the verifier had been comparing its own statically imported manifests against whatever root it was handed, which answers correctly about the repository it lives in and tells you nothing about the tree you gave it, and every gate was green while it did so. Ten further defects came out of twenty five awkward inputs put through the finished checkers after the suite was already green, and each of the ten has a regression test named after what went wrong rather than after the rule. No dependencies, Node 20.18.1 exactly, 22.23.5 and 24.11.1. |
 
-## Pattern libraries
+### Pattern libraries
 
 These are patterns, not client work. Everything here is generalised, runnable
 and, where it can be, verified by machine. Most are drawn from delivered
@@ -78,7 +97,11 @@ its own README.
 | [consent-and-analytics-hygiene](https://github.com/BuildWithAbdullah/consent-and-analytics-hygiene) | A cookie banner is usually the worst keyboard trap on a site, the consent defaults are usually declared underneath the thing they are meant to govern, and the tag container nobody reads is where both of those are actually decided. One checker for all three, reading five kinds of input: the page, the script beside it, a captured set of response headers, a tag container export and the consent platform configuration. Two of the five are configuration rather than code, because a pre enabled category and a tag that waives consent are invisible in both the page and the network capture, and an export is the only place a tag somebody judged not to need consent can be told apart from a tag nobody has ever looked at. A catalogue of 64 findings across 7 areas, one entry per reason rather than one per check, each declaring the complete set of severities it can carry and asserted in both directions, with the second direction run over an invented finding as well so that a passing comparison is not passing because the loop body never ran. 21 pattern pairs and 19 fixtures, every one declaring the exact set of findings it produces, compared both ways. Four of the six defects found while building it were found by exactly that, a corrected artefact still reporting something. A value somebody had hashed in order to be careful was reported as a telephone number, because a hex digest holds a long run of digits. An order reference was reported the same way after the first fix, because the separators a telephone number may contain are the same ones that delimit a reference, so the digits stand alone and only the letters two characters further out say otherwise. A date was reported after the second. And every array append in an application was read as a measurement call, because the match was on any member named push rather than on the measurement queue. The other two were in the scanner itself: an element lost its own text whenever its tag held raw text, so a control made of an inline icon with a title had no accessible name at all, and the first fix for that counted the title twice. 11 declared limits, eight that hide a problem and three that manufacture a finding you have to know to discard, each with a blind artefact and a contrast artefact asserted exactly, and the semantics of each kind asserted too, so a limit that has quietly started reporting something fails rather than still reading as a limit. The eleventh came out of adversarial probing rather than a failing test: a raw angle bracket inside an attribute value ends the start tag early, so a control whose label carries one is silently no longer recognised, and that one is declared rather than fixed. Three scanners in the repository read their own declarations before they were made to stop, and the guard asserting that the corpus comparisons are exact is the instructive one: assembling its needle at run time does not help when the scanner sits inside its own subject, so it had to move to another file entirely. 815 tests and 54 repository assertions, no dependencies including no HTML parser, Node 20.18.1 exactly, 22.23.5 and 24.11.1. |
 | [ai-integration-patterns](https://github.com/BuildWithAbdullah/ai-integration-patterns) | Transport, streaming, structured output, a tool allowlist, the trust boundary and cost ceilings for a language model behind a website. Every module ships beside a naive implementation of the same thing, and ten pairs grade both: the naive side has to keep exhibiting exactly the defect it is there for, and the fixed side has to keep exhibiting exactly the limits the repository admits it cannot clear. Writing them found fifteen defects that had already shipped. The validator guarding the tool boundary used `key in value`, which walks the prototype chain, so a tool call carrying a property named constructor satisfied a schema that forbade additional properties. It also ignored every constraint it had not implemented, so minLength 8 accepted the empty string, and a typo in a type validated nothing at all. The budget ceiling checked, then awaited, then recorded, so three concurrent requests of 805 tokens all passed a ceiling of 1000. And the abort path, in a file whose own comment explains that an abandoned response keeps billing until somebody hangs up, only checked the signal when an event arrived, so a stream that had gone quiet could not be cancelled; the first attempt at fixing that reintroduced it, and the pair caught both. 158 tests, 487 repository assertions, 61 catalogued failure modes, no dependencies, no API key needed to run any of it. A capability repository rather than extracted client work, and it says so. |
 
----
+</details>
+
+## Latest writing
+
+- [axe says zero violations. A keyboard user still can't check out.](https://dev.to/buildwithabdullah/axe-says-zero-violations-a-keyboard-user-still-cant-check-out-1h8o)
 
 ## How I work
 
@@ -103,8 +126,6 @@ Content Security Policy, or not to force two-factor before administrators are
 enrolled, is a finding with reasoning attached. An undocumented omission just
 looks like an oversight.
 
----
-
 ## Stack
 
 `WordPress` `WooCommerce` `Shopify` `Liquid` `Elementor` `Divi` `Wix`
@@ -113,20 +134,14 @@ looks like an oversight.
 
 **Accessibility tooling** `axe DevTools` `WAVE` `Lighthouse` `NVDA` `PAC 3`
 
----
-
 ## Webwright Labs
 
-I run [Webwright Labs](https://webwrightlabs.com), a web engineering studio, and I
-lead the engineering there. I work with the studio team, and we work white label for
-agencies, which means the work ships under your name and your client never hears
-mine.
+I am the founder of [Webwright Labs](https://webwrightlabs.com) ([@webwrightlabs](https://github.com/webwrightlabs)),
+a web engineering studio. We build, fix, speed up, secure and look after websites and
+web applications, and we work white label for agencies, so the work ships under your name.
 
-The repositories above are mine rather than the studio's. They are patterns
-pulled out of delivered work and generalised until nothing client-specific is
-left, which is why they can be published at all.
-
----
+The repositories on this page are mine. They are patterns pulled out of delivered work and
+generalised until nothing client specific is left, which is why they can be published at all.
 
 ## Contact
 
