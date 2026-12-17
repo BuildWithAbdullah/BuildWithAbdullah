@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Abdullah Shabbir, web engineer and founder of Webwright Labs. Accessibility, speed, security, migrations and builds for 100+ websites." width="100%">
+  <img src="assets/banner.png" alt="Abdullah Shabbir, web engineer and founder of Webwright Labs. AI integration, accessibility, speed and security." width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,8 @@
 
 # Abdullah Shabbir
 
-**I handle the technical side of websites.** Slow pages, failed accessibility audits,
+**I handle the technical side of websites, including AI.** Language model features
+built into real sites and workflows, slow pages, failed accessibility audits,
 hacked sites, risky migrations and builds that need to be right the first time.
 I have done this since 2023, across 100+ websites, and I run
 [Webwright Labs](https://webwrightlabs.com) ([@webwrightlabs](https://github.com/webwrightlabs)).
@@ -24,28 +25,42 @@ Everything below is open source, tested by machine, and honest about what a mach
 <tr>
 <td width="50%" valign="top">
 
-**Accessibility**<br>
-ADA and WCAG 2.2 Level AA audits, remediation and verification, including PDFs and forms. Keyboard and screen reader testing by hand, not scanner output alone.
+**AI integration and automation**<br>
+Assistants, chatbots and AI features built into websites and apps, plus workflow automation. Engineered like any other production code: streaming, structured output, a tool allowlist, a trust boundary, retries and a cost ceiling.
 
 </td>
 <td width="50%" valign="top">
 
-**Speed and Core Web Vitals**<br>
-LCP, INP and CLS diagnosed by phase, so the fix lands on the part of the metric that is actually slow.
+**Accessibility**<br>
+ADA and WCAG 2.2 Level AA audits, remediation and verification, including PDFs and forms. Keyboard and screen reader testing by hand, not scanner output alone.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**Security and recovery**<br>
-Hardening, malware cleanup, blocklist delisting and incident follow up that closes the way in, not just the symptom.
+**Speed and Core Web Vitals**<br>
+LCP, INP and CLS diagnosed by phase, so the fix lands on the part of the metric that is actually slow.
 
 </td>
 <td width="50%" valign="top">
 
+**Security and recovery**<br>
+Hardening, malware cleanup, blocklist delisting and incident follow up that closes the way in, not just the symptom.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Migrations, SEO and builds**<br>
 Zero downtime moves, DNS and mail that survive them, technical SEO, and builds on WordPress, Shopify, Wix, Squarespace, Webflow and React.
+
+</td>
+<td width="50%" valign="top">
+
+**Care plans**<br>
+Monitoring, updates, backups and fixes every month, so the site keeps passing after launch.
 
 </td>
 </tr>
@@ -55,6 +70,7 @@ Zero downtime moves, DNS and mail that survive them, technical SEO, and builds o
 
 | | What it does | Try it |
 |---|---|---|
+| [**AI Integration Patterns**](https://github.com/BuildWithAbdullah/ai-integration-patterns) | Putting a language model behind a website: streaming, structured output, a tool allowlist, the trust boundary and a cost ceiling, each tested against a naive version | `npm test` |
 | [**WCAG Fix Library**](https://github.com/BuildWithAbdullah/wcag-fix-library) | Failing and corrected markup by WCAG criterion, with a real browser audit of the failures scanners never report | `npm run axe` |
 | [**site-audit**](https://github.com/BuildWithAbdullah/site-audit-cli) | Accessibility, Core Web Vitals, SEO and security headers in one command, plus what no scanner can check | `npx github:BuildWithAbdullah/site-audit-cli <url>` |
 | [**WordPress Security Hardening**](https://github.com/BuildWithAbdullah/wordpress-security-hardening) | Must-use plugins and a live security header check, every verdict tested | `bash scripts/check-headers.sh <url>` |
