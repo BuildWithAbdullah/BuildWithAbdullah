@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Abdullah Shabbir, web engineer and founder of Webwright Labs. AI integration, accessibility, speed and security." width="100%">
+  <img src="assets/banner.png" alt="Abdullah Shabbir, founder of Webwright Labs. AI and web engineering studio. Accessible, fast and secure websites." width="100%">
 </p>
 
 <p align="center">
@@ -11,11 +11,10 @@
 
 # Abdullah Shabbir
 
-**I handle the technical side of websites, including AI.** Language model features
-built into real sites and workflows, slow pages, failed accessibility audits,
+**I run [Webwright Labs](https://webwrightlabs.com) ([@webwrightlabs](https://github.com/webwrightlabs)), an AI and web engineering studio.**
+AI built into real sites and workflows, and accessible, fast and secure websites.
+I have worked on 100+ websites since 2023: failed accessibility audits, slow pages,
 hacked sites, risky migrations and builds that need to be right the first time.
-I have done this since 2023, across 100+ websites, and I run
-[Webwright Labs](https://webwrightlabs.com) ([@webwrightlabs](https://github.com/webwrightlabs)).
 
 Everything below is open source, tested by machine, and honest about what a machine cannot check.
 
